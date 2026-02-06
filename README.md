@@ -1,1 +1,1 @@
-# README
+Hi I'm Christina Tu. I'm a senior majoring in Information Technology Infrastructure at the University of Minnesota, Twin Cities. I'm currently in a self-designed path focusing on becoming a UX Analyst. I'm leaning towards fixing user interfaces for clients and making it efficient for users. Not exactly designing user interfaces or being a front-end developer, but more in between those two.
